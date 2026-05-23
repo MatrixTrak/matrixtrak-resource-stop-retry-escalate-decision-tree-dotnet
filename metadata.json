@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-05-23T11:14:41.627Z",
+  "resourceSlug": "stop-retry-escalate-decision-tree-dotnet",
+  "title": "Stop / Retry / Escalate decision tree (template)",
+  "description": "A decision tree for bounded retries: classify failures, enforce time budgets, and escalate with an operator payload.",
+  "category": ".NET",
+  "pillar": "",
+  "canonicalResourceUrl": "https://matrixtrak.com/resources/stop-retry-escalate-decision-tree-dotnet",
+  "primaryPostSlugs": [
+    "retry-logic-when-resilience-makes-outages-worse"
+  ],
+  "secondaryRelatedPostSlugs": []
+}
