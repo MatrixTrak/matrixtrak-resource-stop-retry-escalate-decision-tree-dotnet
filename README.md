@@ -17,6 +17,14 @@ It is designed for quick implementation support, community sharing, and stable v
 
 A decision tree for bounded retries: classify failures, enforce time budgets, and escalate with an operator payload.
 
+## Repository Contents
+
+- `resources/` contains shipped files copied from MatrixTrak public ship assets when available
+- `docs/post-mapping.md` maps this resource to related blog posts
+- `docs/resource-files.md` lists included files and source mapping
+- Included shipped files:
+  - resources/retry-logic-when-resilience-makes-outages-worse.zip
+
 ## Who This Is For
 
 - Engineers handling production incidents and reliability gaps
