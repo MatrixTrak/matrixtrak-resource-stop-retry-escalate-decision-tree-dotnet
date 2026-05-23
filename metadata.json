@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-23T12:44:43.432Z",
+  "generatedAt": "2026-05-23T12:57:43.391Z",
   "resourceSlug": "stop-retry-escalate-decision-tree-dotnet",
   "title": "Stop / Retry / Escalate decision tree (template)",
   "description": "A decision tree for bounded retries: classify failures, enforce time budgets, and escalate with an operator payload.",
